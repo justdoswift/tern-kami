@@ -86,6 +86,7 @@ These accent channels take precedence over a program's surface palette. Ordinary
 - **Light only.** Kami stays paper-colored even when the system appearance is dark. Disable it before using another theme.
 - Styles native Tern chrome, Markdown surfaces, theme-driven code colors, and terminal ANSI colors. It does not inject CSS into browser blocks or websites.
 - Working-text shimmer uses deep ink-blue text with a brighter blue sweep. The highlight remains readable on paper and card backgrounds; native animation timing and reduced-motion behavior are preserved.
+- A scoped inline Reader compatibility rule keeps folded “Worked for …” summaries separate from usage rows on Tern 0.9.0, without adding space on 0.8.4. It does not change the **Fold tool calls** preference or Session headings.
 - Installed on the local window side only. Installing it on a remote SSH host does not theme connected clients. Tern's Web client does not execute window plugins.
 - No dependencies, network requests, shell commands, or recurring timers. One deferred load callback performs font setup when needed, including an upgrade in an already-open window. The plugin installs one stylesheet and stores a font-preference backup in its local `tern.kv` data; only font-family preferences are written.
 - Existing layout, keyboard shortcuts, terminal font size, and focus behavior remain under Tern's control. Avoid enabling multiple global theme plugins together.
@@ -93,6 +94,7 @@ These accent channels take precedence over a program's surface palette. Ordinary
 - **仅浅色。** 系统为深色时也保持纸面配色；切换其他主题前请停用本插件。
 - 覆盖原生界面、Markdown、跟随主题的代码高亮及终端 ANSI 配色；不向浏览器面板或网页注入样式。
 - 工作状态文字采用更深的墨蓝底色与更亮的蓝色扫光，高亮在纸面与卡片底色上仍清晰可读；保留原生动画速度和减少动态效果行为。
+- 针对行内 Reader 会话的兼容样式修复 Tern 0.9.0 中“Worked for …”折叠摘要与统计行重叠的问题，不给 0.8.4 增加额外间距。不改 **Fold tool calls** 偏好或 Session 标题。
 - 只在本机窗口端生效。安装到远程 SSH 主机不会改变连接客户端的主题；Tern Web 客户端不运行窗口插件。
 - 零依赖，不联网、不执行外部命令、不设循环定时器。加载后通过一次性回调按需配置字体，也支持已打开窗口中的插件升级。插件注册一个样式表，并通过本地 `tern.kv` 保存字体设置备份；只写入字体族偏好，不改其他设置。
 - 保留 Tern 的布局、快捷键、终端字号和焦点行为。请勿同时启用多个全局主题插件。
@@ -148,6 +150,10 @@ Tool-content sizing is checked in the native renderer with mixed Chinese/English
 Todo HUD popovers are checked in 1120 × 760 and 760 × 620 native windows with Chinese/English wrapping, done/active/pending/blocked states, and mouse/keyboard opening and phase disclosure. Popover headings and task text scale together; icon dimensions, phase hit areas, the HUD pill, prose, and full-list layout remain unchanged.
 
 Todo 浮条弹层通过 1120 × 760 与 760 × 620 原生窗口验证，覆盖中英文换行、完成／进行中／待办／阻塞状态，以及鼠标／键盘打开弹层和折叠阶段。弹层标题与任务正文一起缩小；图标尺寸、阶段点击区域、浮条按钮、正文及完整列表布局保持不变。
+
+Fold-layout checks use isolated macOS native renderers for Tern 0.8.4 and 0.9.0, not a running personal session. They cover two-/three-tool groups, mouse and keyboard disclosure, hidden-content accessibility, 1120 × 760 and 760 × 620 windows, 13px/16px native font scaling, long Chinese/English labels, updates while folded, trailing groups, and virtualized scrollback after toggling folding. Visible 0.8.4 transcript geometry and total height stay unchanged.
+
+折叠布局使用隔离的 macOS / Tern 0.8.4 与 0.9.0 原生渲染器验证，不操作正在使用的个人会话。覆盖两项／三项工具组、鼠标与键盘展开折叠、折叠内容的无障碍隐藏、1120 × 760 与 760 × 620 窗口、13px／16px 原生字号缩放、中英文长标题、折叠期间更新、末尾工具组，以及切换折叠后的虚拟化历史滚动。0.8.4 的可见会话布局及总高度保持不变。
 
 ## Credits & license / 致谢与许可
 

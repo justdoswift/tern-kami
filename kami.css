@@ -270,6 +270,23 @@ button.sf-el[data-tone='accent']:not([aria-disabled='true']):hover {
   font-size: 0.9em;
 }
 
+/* Tern 0.9 loses an inline Reader fold header's height when its first work
+   node is display:none. Keep that node as a hidden 24px measurement anchor.
+   Absolute positioning leaves 0.8.4's normal flow unchanged; opening the fold
+   restores every native tool style. Do not offset or hide the usage row. */
+.tv-block > .sf-chat-reader.sf-main > .sf-work-head:not(.open) + .sf-work.sf-folded {
+  display: block;
+  position: absolute;
+  height: 24px !important;
+  min-height: 0 !important;
+  max-height: 24px !important;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
 /* Paths have their own native size; scale it without resizing tool names. */
 .sf-region .sf-tool-target.path {
   zoom: 0.9;
