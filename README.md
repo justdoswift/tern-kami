@@ -54,9 +54,9 @@ Tool-card code, diffs, ANSI output, and header file paths render at 90% of their
 
 工具卡片中的代码、差异、ANSI 输出及标题中的文件路径按原字号的 90% 显示，使 JetBrains Mono 与周围正文更协调。不改原生字体偏好、正文、独立代码块、工具名称和操作控件，也不调整 Session 标题。
 
-Background-job/process status notices, full timestamp/usage rows, and full Todo lists also use 90% text sizing, with Todo notes kept smaller than task text. Already-compact usage rows, status colors, icons, disclosure targets, and the compact Todo HUD retain their native behavior.
+Background-job/process status notices, full timestamp/usage rows, full Todo lists, and expanded Todo HUD popovers also use 90% text sizing. Todo notes and popover phase counts stay smaller than task text. Already-compact usage rows, status colors, icon dimensions, disclosure targets, and the compact Todo HUD pill retain their native behavior.
 
-后台任务／进程状态提示、完整时间与用量统计行、完整 Todo 列表的文字同样按 90% 显示，Todo 备注保持比任务正文更小。原本紧凑的统计行、状态颜色、图标、折叠操作区域及紧凑 Todo 浮条保留原生行为。
+后台任务／进程状态提示、完整时间与用量统计行、完整 Todo 列表及 Todo 浮条展开弹层的文字同样按 90% 显示。Todo 备注与弹层阶段计数保持比任务正文更小。原本紧凑的统计行、状态颜色、图标尺寸、折叠操作区域及紧凑 Todo 浮条按钮保留原生行为。
 
 ## Palette / 配色
 
@@ -144,6 +144,10 @@ Font checks use a separate native window and cover first-load and existing-windo
 Tool-content sizing is checked in the native renderer with mixed Chinese/English output, aligned columns, first/last-line previews, expand/collapse, scrolling to the final line, text selection, and compact-window wrapping. Status notices and full Todo lists cover long-text wrapping, with Todo disclosure checked by mouse and keyboard. Tool-header paths and full usage rows cover narrow-window ellipsis/wrapping and mouse/keyboard disclosure; native tool-name, compact-usage, and standalone-code sizes remain unchanged.
 
 工具内容字号通过原生渲染验证，覆盖中英文混排、列对齐、首尾预览、展开／折叠、滚动至末行、文字选取及窄窗口换行。状态提示与完整 Todo 列表覆盖长文本换行，Todo 折叠展开同时验证鼠标和键盘操作。工具标题路径与完整统计行验证了窄窗口省略／换行及鼠标／键盘折叠操作；工具名称、紧凑统计行与独立代码块的原生字号保持不变。
+
+Todo HUD popovers are checked in 1120 × 760 and 760 × 620 native windows with Chinese/English wrapping, done/active/pending/blocked states, and mouse/keyboard opening and phase disclosure. Popover headings and task text scale together; icon dimensions, phase hit areas, the HUD pill, prose, and full-list layout remain unchanged.
+
+Todo 浮条弹层通过 1120 × 760 与 760 × 620 原生窗口验证，覆盖中英文换行、完成／进行中／待办／阻塞状态，以及鼠标／键盘打开弹层和折叠阶段。弹层标题与任务正文一起缩小；图标尺寸、阶段点击区域、浮条按钮、正文及完整列表布局保持不变。
 
 ## Credits & license / 致谢与许可
 

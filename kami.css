@@ -255,14 +255,18 @@ button.sf-el[data-tone='accent']:not([aria-disabled='true']):hover {
 }
 
 /* Auxiliary notices, full usage rows and Todo lists should not dominate prose.
-   Keep compact usage rows, native row geometry and interaction targets. */
+   Keep compact usage rows, the Todo pill, row geometry and interaction targets. */
 .sf-region [data-role='omp.status-block'] .sf-text,
 .sf-region [data-role='omp.usage'],
-.sf-region .sf-checklist.full {
+.sf-region .sf-checklist.full,
+.sf-region .sf-checklist.hud .sf-ck-pop,
+.sf-region .sf-checklist.hud .sf-ck-pop .sf-ck-ph .t {
   font-size: calc(var(--sf-fs) * 0.9);
 }
 
-.sf-region .sf-checklist.full .sf-ck-note {
+.sf-region .sf-checklist.full .sf-ck-note,
+.sf-region .sf-checklist.hud .sf-ck-pop .sf-ck-note,
+.sf-region .sf-checklist.hud .sf-ck-pop .sf-ck-ph .n {
   font-size: 0.9em;
 }
 
